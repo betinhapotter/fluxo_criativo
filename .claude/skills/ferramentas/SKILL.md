@@ -1,3 +1,9 @@
+---
+name: ferramentas
+description: >
+  Base de conhecimento sobre as ferramentas externas usadas no Workshop Marketing IA e como o toolkit se conecta com cada uma.
+---
+
 # Ferramentas do Workshop. Guia de Integracoes
 
 Base de conhecimento sobre as ferramentas externas usadas no Workshop Marketing IA e como o toolkit se conecta com cada uma.

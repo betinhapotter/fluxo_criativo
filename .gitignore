@@ -149,3 +149,10 @@ package.json
 .codex/*
 !.codex/agents/
 !.codex/hooks.json
+
+# ══════════════════════════════════════════
+# Locais (AIOX e ferramentas)
+# ══════════════════════════════════════════
+.env.*.local
+node_modules/
+.smart-env

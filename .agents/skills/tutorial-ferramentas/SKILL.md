@@ -1,3 +1,9 @@
+---
+name: tutorial-ferramentas
+description: >
+  Gera a Trilha de Ferramentas do workshop como pagina HTML interativa.
+---
+
 # Skill: Tutorial de Ferramentas
 
 Gera a Trilha de Ferramentas do workshop como pagina HTML interativa.
